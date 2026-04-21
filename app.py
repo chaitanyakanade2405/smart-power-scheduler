@@ -588,10 +588,10 @@ minimising cost while keeping essential devices running when needed.
 
 | Device | Power | Essential |
 |--------|-------|-----------|
-| ❄️ AC | 1.5 kW | Yes |
-| 💡 Lights | 0.3 kW | Yes |
-| 🫧 Washing Machine | 0.8 kW | No |
-| 🔋 EV Charger | 2.0 kW | No |
+| ❄️ AC | 1.5 kW | Yes — min 8 hrs, mandatory 12PM–10PM |
+| 💡 Lights | 0.3 kW | Yes — min 6 hrs, mandatory 6PM–11PM |
+| 🫧 Washing Machine | 0.8 kW | No — min 1 hr, fully schedulable |
+| 🔋 EV Charger | 2.0 kW | No — min 2 hrs, fully schedulable |
 
 Essential devices get comfort penalties if turned OFF during morning/evening.
 Non-essential devices are freely schedulable — the agent learns to run them at night.
